@@ -1,5 +1,5 @@
-oldversion=0.03
-newversion=0.04
+oldversion=0.05
+newversion=0.06
 exe=游戏高速下载器.exe
-sha256=7688ba844a55d5f7fa1b1d04333762a391631a9b9d5a0b588c4781195fbfbe2a
-bytes=38063159
+sha256=17e77c86792b7044da82aee86854e746bca99210f2bf2c7275b4c7d95aa39a4d
+bytes=38066524
